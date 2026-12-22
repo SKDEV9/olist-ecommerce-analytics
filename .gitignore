@@ -1,0 +1,15 @@
+# Dados brutos e arquivos compactados (não sobem para o GitHub)
+data/raw/*
+!data/raw/.gitkeep
+*.csv
+*.zip
+
+# Credenciais e variáveis de ambiente
+.env
+*.env
+
+# Arquivos temporários do sistema operacional e editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/

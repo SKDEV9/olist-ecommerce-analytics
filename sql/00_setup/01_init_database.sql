@@ -1,0 +1,8 @@
+
+CREATE DATABASE olist_ecommerce
+    WITH
+    ENCONDING = 'UTF-8';
+
+CREATE SCHEMA IF NOT EXISTS raw;
+
+CREATE SCHEMA IF NOT EXISTS analytics;
